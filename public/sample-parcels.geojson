@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "PARCEL_ID": "DEMO-8803-REDONDO",
+        "ADDRESS": "8803 Redondo Dr, Dallas TX 75218",
+        "LOT_SQFT": 7968,
+        "YEAR_BUILT": 2026
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.70835, 32.83825],
+            [-96.70785, 32.83825],
+            [-96.70785, 32.8379],
+            [-96.70835, 32.8379],
+            [-96.70835, 32.83825]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "PARCEL_ID": "DEMO-8619-SANFERN",
+        "ADDRESS": "8619 San Fernando Way, Dallas TX 75218",
+        "LOT_SQFT": 7405,
+        "YEAR_BUILT": 2023
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.70775, 32.83825],
+            [-96.70725, 32.83825],
+            [-96.70725, 32.8379],
+            [-96.70775, 32.8379],
+            [-96.70775, 32.83825]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "PARCEL_ID": "DEMO-8567-SANTACL",
+        "ADDRESS": "8567 Santa Clara Dr, Dallas TX 75218",
+        "LOT_SQFT": 26572,
+        "YEAR_BUILT": 2025
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.70835, 32.8378],
+            [-96.70755, 32.8378],
+            [-96.70755, 32.83745],
+            [-96.70835, 32.83745],
+            [-96.70835, 32.8378]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "PARCEL_ID": "DEMO-1430-PALOMA",
+        "ADDRESS": "1430 N Paloma Dr, Dallas TX 75218",
+        "LOT_SQFT": 17860,
+        "YEAR_BUILT": 2025
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.70745, 32.83825],
+            [-96.70695, 32.83825],
+            [-96.70695, 32.8379],
+            [-96.70745, 32.8379],
+            [-96.70745, 32.83825]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "PARCEL_ID": "DEMO-2014-LAKELAND",
+        "ADDRESS": "2014 Lakeland Dr, Dallas TX 75218",
+        "LOT_SQFT": 8189,
+        "YEAR_BUILT": 2017
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.70835, 32.83735],
+            [-96.70785, 32.83735],
+            [-96.70785, 32.837],
+            [-96.70835, 32.837],
+            [-96.70835, 32.83735]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "PARCEL_ID": "DEMO-8222-SANLEAN",
+        "ADDRESS": "8222 San Leandro Dr, Dallas TX 75218",
+        "LOT_SQFT": 13068,
+        "YEAR_BUILT": 2026
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.70775, 32.83735],
+            [-96.70725, 32.83735],
+            [-96.70725, 32.837],
+            [-96.70775, 32.837],
+            [-96.70775, 32.83735]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "PARCEL_ID": "DEMO-8611-SANFERN",
+        "ADDRESS": "8611 San Fernando Way, Dallas TX 75218",
+        "LOT_SQFT": 7579,
+        "YEAR_BUILT": 2026
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.70745, 32.83735],
+            [-96.70695, 32.83735],
+            [-96.70695, 32.837],
+            [-96.70745, 32.837],
+            [-96.70745, 32.83735]
+          ]
+        ]
+      }
+    }
+  ]
+}
